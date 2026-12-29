@@ -4,7 +4,7 @@
 
 Which customers have similar shopping patterns? This project compares three ways to group 200 mall customers using annual income and spending score. The clearest business finding is that two groups with nearly identical average incomes have spending scores about 65 points apart.
 
-[Open the notebook](UL_PR1.ipynb) · [View the screenshots](screenshots/) · [Download the HTML report](UL_PR1.html)
+[Open the notebook](UL_PR1.ipynb) · [View the screenshots](screenshots/)
 
 ![Three views of customer segments](screenshots/15_comparison.png)
 
